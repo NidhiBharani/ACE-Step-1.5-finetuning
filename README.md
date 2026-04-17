@@ -175,6 +175,14 @@ LANGUAGE=en
 | 🔧 GPU Troubleshooting | [English](./docs/en/GPU_TROUBLESHOOTING.md) |
 | 🔬 Benchmark & Profiling | [English](./docs/en/BENCHMARK.md) \| [中文](./docs/zh/BENCHMARK.md) |
 
+### Developer & Codebase
+
+| Topic | Documentation |
+|-------|---------------|
+| 🧭 Codebase Architecture | [English](./docs/en/CODEBASE_ARCHITECTURE.md) |
+| 🎼 Generation & Serving Pipeline | [English](./docs/en/GENERATION_PIPELINE.md) |
+| 🏋️ Training & Data Pipeline | [English](./docs/en/TRAINING_PIPELINE.md) |
+
 ### Multi-Language Docs
 
 | Language | API | Gradio | Inference | Tutorial | LoRA Training | Install | Benchmark |
